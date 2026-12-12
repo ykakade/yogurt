@@ -1,0 +1,29 @@
+--- before.md
++++ after.md
+@@ -1,5 +1,15 @@
+ ---
+ yogurt-id: ac2bccf8-a881-456e-a1bd-58d59a304ed8
++start: 2026-12-12T12:59
++end: 2026-12-12T13:04
++event-title: "Team standup"
++attendees:
++  - name: "Ann Lee"
++    email: "ann@example.com"
++  - name: "Bo Park"
++    email: null
++  - name: "Cy Dao"
++    email: null
+ folders:
+   - "Client work"
+ ---
+@@ -21,6 +31,10 @@
+ - **Bo Park:** Send the release notes draft by Friday.
+ - **You:** Share the launch plan with the team.
+ 
++## My notes
++
++Follow up on pricing.
++
+ ## Transcript
+ 
+ **You** (0:00)

@@ -1,0 +1,22 @@
+--- after.md
++++ after-person-added.md
+@@ -10,15 +10,18 @@
+     email: null
+   - name: "Cy Dao"
+     email: null
++  - name: "Dee Ray"
++    email: "dee@example.com"
+ folders:
+   - "Client work"
++project: Atlas
+ ---
+ 
+ # Team standup
+ 
+ December 12, 2026 at 12:59 PM · Recorded with [Yogurt](https://yogurt.so)
+ 
+-With: Ann Lee, Bo Park, Cy Dao
++With: Ann Lee, Bo Park, Cy Dao, Dee Ray
+ 
+ ## Launch plan
+ - The site goes live on **Tuesday**.

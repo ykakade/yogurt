@@ -1,0 +1,23 @@
+--- after-person-added.md
++++ after-folder-removed.md
+@@ -12,8 +12,6 @@
+     email: null
+   - name: "Dee Ray"
+     email: "dee@example.com"
+-folders:
+-  - "Client work"
+ project: Atlas
+ ---
+ 
+@@ -24,9 +22,10 @@
+ With: Ann Lee, Bo Park, Cy Dao, Dee Ray
+ 
+ ## Launch plan
++- Follow up on pricing.
+ - The site goes live on **Tuesday**.
+   - The email goes out on Wednesday morning.
+-- With Ann Lee, Bo Park, Cy Dao.
++- With Ann Lee, Bo Park, Cy Dao, Dee Ray.
+ ## Release notes
+ - A draft is due by Friday.
+ 
